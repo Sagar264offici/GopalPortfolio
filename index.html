@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Gopal Thakur — Electrical Engineering Portfolio</title>
+  <meta name="description" content="Gopal Thakur, an electrical engineering diploma student in Uttarakhand. Explore his electronics and IoT projects, skills, education, and achievements.">
+  <meta name="theme-color" content="#050d18">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2314dbfb' d='M19 0 3 19h10l-2 13 18-20H18z'/%3E%3C/svg%3E">
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M3.8 16.8A9.7 9.7 0 1 1 7.2 20.3L2 21.8Z"/><path stroke="none" fill="currentColor" d="M8.3 6.8c.3-.1.7 0 .9.5l.97 2.25c.12.32-.1.64-.43 1.04l-.54.64c.77 1.49 2.07 2.57 3.7 3.17.39-.26.83-1.03 1.13-1.37.18-.2.47-.29.82-.12l2.33 1.1c.34.16.35.53.26 1.04-.26 1.51-1.85 2.23-3.22 2.03-2.84-.41-6.23-3.08-7.54-5.88-.87-1.92-.39-3.85 1.05-4.4z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.7 2h16.6c.94 0 1.7.76 1.7 1.7v16.6c0 .94-.76 1.7-1.7 1.7H3.7c-.94 0-1.7-.76-1.7-1.7V3.7C2 2.76 2.76 2 3.7 2Zm2 7.5V19h3V9.5zm1.52-4.7a1.74 1.74 0 1 0 0 3.48 1.74 1.74 0 1 0 0-3.48Zm3.4 4.7V19h2.95v-4.71c0-1.22.22-2.39 1.75-2.39 1.47 0 1.53 1.37 1.53 2.48V19h2.96v-5.21c0-2.57-.56-4.56-3.56-4.56-1.44 0-2.44.81-2.83 1.58h-.04V9.5Z"/></symbol>
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2.25" y="4.5" width="19.5" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8.6 5.5v13m6.8-13v13" stroke-width="3.4"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5 19 12 7 19.5Z" fill="currentColor"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M21 10V4l-2.5 2.5a8.5 8.5 0 0 0-14.4 3M21 10h-6M3 14v6l2.5-2.5a8.5 8.5 0 0 0 14.4-3M3 14h6"/></symbol>
+    <symbol id="logo" viewBox="0 0 86 48">
+      <path fill="currentColor" d="M40 8H17L6 16 1 33l6 7h22l6-18H19l-2 6h9l-1.6 5H11l-1.8-2 3.5-11.5 5.7-4.3H35zM56 8h29l-2.4 7.4H72.2L64 40h-8.7l8.2-24.6H51Z"/>
+      <path fill="var(--cyan)" d="M55 0 33 26h9l-9 22 24-28H47Z"/>
+    </symbol>
+  </svg>
+  <a href="#projects" class="skip">Skip to projects</a>
+  <header>
+    <div class="shell navbar">
+      <a href="#home" class="logo" aria-label="Gopal Thakur home"><svg><use href="#logo"/></svg></a>
+      <nav id="menu" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn whatsapp" href="{{WHATSAPP}}" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#wa"/></svg>WhatsApp</a>
+      <button type="button" class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="backdrop" aria-hidden="true">
+    <div class="sky"><canvas id="grid"></canvas></div>
+    <div class="vignette"></div>
+  </div>
+  <main>
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="shell intro">
+        <div class="eyebrow">
+          <svg class="signal" viewBox="0 0 52 24" aria-hidden="true"><path d="M1 12h10l4-5 6 14 7-19 6 15 4-5h13"/></svg>
+          Electrical Engineering
+        </div>
+        <h1 id="name">Gopal<br><span>Thakur</span></h1>
+        <p>Final-year diploma student exploring power systems, electronics, and the Internet of Things through hands&#8209;on projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View Projects <svg class="icon"><use href="#right"/></svg></a>
+          <a class="btn secondary" href="{{PDF}}" download="Gopal_Thakur_Resume.pdf"><svg class="icon"><use href="#download"/></svg>Download Resume</a>
+        </div>
+      </div>
+      <div class="shell hero-foot">
+        <div class="socials">
+          <a aria-label="Gopal on LinkedIn" href="{{LINKEDIN}}" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#linkedin"/></svg></a>
+          <a href="mailto:{{EMAIL}}" aria-label="Email Gopal"><svg class="icon"><use href="#email"/></svg></a>
+          <span class="location"><svg class="icon"><use href="#pin"/></svg>Uttarakhand, India</span>
+        </div>
+        <a class="scroll" href="#projects"><i></i>Scroll to explore</a>
+      </div>
+    </section>
+    <section class="shell block" id="projects" aria-labelledby="projectTitle">
+      <div class="section-title" data-reveal>
+        <div class="eyebrow">01 / Projects</div>
+        <h2 id="projectTitle">Selected projects<span>.</span></h2>
+      </div>
+      <div class="projects">
+        <article data-reveal>
+          <div class="stage" aria-hidden="true"><canvas id="adapter"></canvas></div>
+          <small>Electronics &nbsp; / &nbsp; DIY build</small>
+          <h3><button data-project="0" aria-haspopup="dialog">Bluetooth Audio Adapter <svg class="icon"><use href="#out"/></svg></button></h3>
+          <p>Can parts from a broken wireless earbud give a pair of wired headphones a Bluetooth connection?</p>
+        </article>
+        <article data-reveal>
+          <div class="stage" aria-hidden="true"><canvas id="sensor"></canvas></div>
+          <small>IoT &nbsp; / &nbsp; Prototype in development</small>
+          <h3><button data-project="1" aria-haspopup="dialog">PahaadSaathi <svg class="icon"><use href="#out"/></svg></button></h3>
+          <p>A mountain monitoring concept that pairs local ground sensors with long-range radio communication.</p>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="shell block two-col" aria-labelledby="skillTitle">
+      <div class="section-title" data-reveal>
+        <div class="eyebrow">02 / Skills</div>
+        <h2 id="skillTitle">Technical <br>skills<span>.</span></h2>
+        <p>Next, I want to learn how industrial automation and programmable logic controllers work in practice.</p>
+        <div class="scope" aria-hidden="true"><svg viewBox="0 0 320 86"><path d="M-160 43 Q-120 -33 -80 43 T0 43T80 43T160 43T240 43T320 43T400 43T480 43"/><path d="M-160 43 Q-120 102 -80 43 T0 43T80 43T160 43T240 43T320 43T400 43T480 43"/></svg></div>
+      </div>
+      <div class="skills-list" data-reveal>
+        <details open>
+          <summary>Electrical systems</summary>
+          <p>My coursework covers electrical measurements, safety fundamentals, power distribution and the role of substations in the grid.</p>
+        </details>
+        <details>
+          <summary>Electronics</summary>
+          <p>I identify basic components, trace connections and troubleshoot simple circuits. My audio adapter project gave me a way to experiment with reusing parts.</p>
+        </details>
+        <details>
+          <summary>Microcontrollers &amp; IoT</summary>
+          <p>I’m getting started with Arduino and ESP32. I’m studying sensor interfaces and how LoRa radios could carry measurements between remote sites.</p>
+        </details>
+        <details>
+          <summary>Communication &amp; teamwork</summary>
+          <p>Hackathons have given me practice researching ideas, presenting them and solving problems with a team. I speak Hindi and English.</p>
+        </details>
+      </div>
+    </section>
+    <section id="journey" class="shell block two-col" aria-labelledby="journeyTitle">
+      <div class="section-title" data-reveal>
+        <div class="eyebrow">03 / Journey</div>
+        <h2 id="journeyTitle">Education &amp; <br>experience<span>.</span></h2>
+        <p>From the classroom in Garhi Shyampur to a visit to a power substation.</p>
+      </div>
+      <div class="journey-list">
+        <div data-reveal>
+          <small>Diploma &nbsp; / &nbsp; Expected 2027</small>
+          <h3>Electrical Engineering</h3>
+          <p>Uttarakhand Institute of Polytechnic<br>Garhi Shyampur, Uttarakhand</p>
+          <div class="grades"><b>8.39 <span>CGPA</span></b></div>
+        </div>
+        <div data-reveal><small>Track winner</small><h3>AlgoNex 1.0</h3><p>Best Emerging Idea &amp; Future Potential</p></div>
+        <div data-reveal><small>Participant</small><h3>National-level hackathon</h3><p>At IIIT Delhi, I worked with a team to develop ideas for a technical challenge.</p></div>
+        <div data-reveal><small>Academic visit</small><h3>PTCUL substation</h3><p>I visited a substation to see how the equipment I’d studied fits into the power grid.</p></div>
+        <div data-reveal><small>Tutoring</small><h3>Science &amp; mathematics tutor</h3><p>I help school students work through problems step by step and understand the concepts behind each answer.</p></div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="contactTitle">
+      <div class="shell block" data-reveal>
+        <div class="eyebrow">04 / Contact</div>
+        <h2 id="contactTitle">Let’s connect<span>.</span></h2>
+        <p>I’m looking for hands-on experience in electrical engineering. Have a project in mind?</p>
+        <div class="actions">
+          <a href="{{WHATSAPP}}" class="btn primary" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#wa"/></svg>Chat on WhatsApp</a>
+          <a class="btn secondary" href="{{LINKEDIN}}" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon"><use href="#out"/></svg></a>
+        </div>
+        <div class="contacts">
+          <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+          <a href="{{WHATSAPP}}" target="_blank" rel="noopener noreferrer">{{PHONE}}</a>
+        </div>
+      </div>
+      <footer class="shell">
+        <span>© Gopal Thakur</span>
+        <a href="#home">Back to top<svg class="icon"><use href="#right"/></svg></a>
+      </footer>
+    </section>
+  </main>
+  <button class="motion circle" aria-label="Pause animations" title="Pause animations">
+    <svg class="icon"><use href="#pause"/></svg>
+  </button>
+  <dialog aria-labelledby="detailTitle">
+    <div class="detail">
+      <button type="button" autofocus class="circle close" aria-label="Close project"><svg class="icon"><use href="#x"/></svg></button>
+      <div class="stage" id="viewer">
+        <canvas id="inspect" aria-label="Interactive 3D concept model, drag or use left and right arrow keys to rotate" tabindex="0"></canvas>
+        <span class="hint"><svg class="icon"><use href="#rotate"/></svg>Drag to rotate</span>
+      </div>
+      <div class="detail-copy">
+        <small id="detailType"></small><h2 id="detailTitle"></h2>
+        <div id="detailText"></div>
+      </div>
+    </div>
+  </dialog>
+  <template id="adapter-info">
+    <p>I wanted to reuse the electronics inside a broken true wireless earbud. I explored how its Bluetooth receiver could send audio to wired earphones, headphones or speakers through a 3.5 mm jack.</p>
+    <h3>What I explored</h3>
+    <p>Identifying reusable components, finding the audio output and checking how it could connect to different listening devices.</p>
+  </template>
+  <template id="sensor-info">
+    <p>In mountain areas prone to landslides, changes in soil moisture and vibration can be hard to observe from a distance. My idea is to collect both measurements locally and send them over LoRa radio.</p>
+    <h3>Proposed hardware</h3>
+    <p>An ESP32-S3, an MPU6050 accelerometer and gyroscope, an SW-420 vibration sensor, a capacitive soil moisture probe and a LoRa module.</p>
+    <h3>Development stage</h3>
+    <p>I’m exploring a prototype for ground monitoring. Its ability to predict landslides has not been validated.</p>
+  </template>
+  <script>/* SCRIPT */</script>
+</body></html>
