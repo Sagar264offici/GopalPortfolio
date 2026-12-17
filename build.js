@@ -21,7 +21,7 @@ const fallbacks=['grid','grid-mobile','adapter','sensor'].map(name=>{
   const rule='.fallback #'+(mobile?'grid':name)+'{background:center/100% 100% no-repeat url("'+data(path)+'")}'
   return mobile?'@media(max-width:740px){'+rule+'}':rule
 }).join('\n')
-const html=read('index.html').replace('/* STYLES */',()=>read('style.css')+'\n'+fallbacks)
+const html=read('template.html').replace('/* STYLES */',()=>read('style.css')+'\n'+fallbacks)
   .replace(/\{\{(\w+)\}\}/g,(_,k)=>assets[k]??'')
   .replace('/* SCRIPT */',()=>js.outputFiles[0].text.replaceAll('</script','<\\/script'))
   .replace('</body>',()=>'<template id="licenses">'+licenses.replaceAll('<','&lt;')+'</template></body>')
